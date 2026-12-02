@@ -90,11 +90,11 @@ No Need To Ask Wifi Password, HACK it..! This Cyber Security Tool, Will Hack For
 # Feel Free To Contact Me.
 
 
- ### if you like my work, Buy me a Cup of Coffee PhonePay/PayTm/GPAy 9768367597
+ ### if you like my work, Buy me a Cup of Coffee PhonePay/PayTm/GPAy 9022861423
 
-### - [Whats App chat](https://wa.me/+919768367597)
+### - [Whats App chat](https://wa.me/+919022861423)
 
-### - [Instagram](https://www.instagram.com/ankit_kanojiiya/)
+### - [Instagram](https://www.instagram.com/sidd.notfound/)
 
 
 # Disclaimer 
