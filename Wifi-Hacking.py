@@ -185,12 +185,12 @@ def intro():
         cmd = os.system("clear")
         print("""
 Hi.
-My Name is 4nk17, A Ethical Hacker,Bug Bounty Hunter,Currently Working as Cyber Security Researcher.
+My Name is Sidd, A Ethical Hacker,Bug Bounty Hunter,Currently Working as Cyber Security Researcher.
 you can find on Instagram
 
-https://www.instagram.com/ankit_kanojiiya/
+https://www.instagram.com/sidd.notfound/
 
-Contack me +919768367597
+Contack me +919022861423
 
 Feel Free to Contact,
 
