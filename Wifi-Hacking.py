@@ -188,9 +188,9 @@ Hi.
 My Name is Sidd, A Ethical Hacker,Bug Bounty Hunter,Currently Working as Cyber Security Researcher.
 you can find on Instagram
 
-https://www.instagram.com/sidd.notfound/
+https://www.instagram.com/sidd.offsidd/
 
-Contack me +919022861423
+Contack me +91 9022861423
 
 Feel Free to Contact,
 
